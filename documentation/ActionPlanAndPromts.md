@@ -1,4 +1,4 @@
-Action/Plan
+### Action/Plan
 - Understand the problem statement
 - Understand the each concept suggested in the Question
 1.Use Python or Node.js
@@ -15,10 +15,10 @@ Action/Plan
 
 
 
-## Conversation with ChatGPT to learn the concept
+### Conversation with ChatGPT to learn the concept
 https://chatgpt.com/share/69d1ccb3-a41c-83a6-9d31-df0ad08b9efc
 
-# Prompt used to build the project from scratch
+### Prompt used to build the project from scratch
 Design and guide the step-by-step implementation of a simple AI-powered assistant application for a manufacturing ERP system. The goal is to build a fully working application locally with basic but functional features.
 
 The application should allow an admin to query business data (sales, inventory, employee tasks, and commissions) using natural language.
@@ -105,8 +105,7 @@ Data flow explanation
 Step-by-step implementation plan (primary focus)
 Key design decisions and trade-offs
 
-# ----------------------------------------------------------- #
-# The output of above promt which is used to build the project
+### The output of above promt which is used to build the project
 ## Plan: Local ERP AI Assistant Build
 
 Build a minimal but fully functional Python application in incremental vertical slices: generate realistic mock ERP data, expose API-like data functions, add data cleaning and normalization, implement 7-day demand forecasting, create a LangChain RAG pipeline over structured data using LLaMA via Ollama, and expose chat plus forecast endpoints with FastAPI. This approach keeps every step runnable while enforcing grounding, clarifications, and noisy-data handling.
@@ -236,6 +235,6 @@ Build a minimal but fully functional Python application in incremental vertical 
 8. API E2E check: call /chat and /forecast endpoints and verify JSON contracts and citations.
 9. Test suite: run all unit and integration tests locally.
 
-# ----------------------------------------------------------------- #
+
 
 
