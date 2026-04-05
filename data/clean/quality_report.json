@@ -1,0 +1,42 @@
+{
+  "sales": {
+    "before_rows": 300,
+    "after_rows": 291,
+    "duplicates_before": 8,
+    "duplicates_removed": 9,
+    "missing_values_before": 6,
+    "missing_values_after": 0,
+    "product_names_canonicalized": 10,
+    "rows_had_missing": 6
+  },
+  "inventory": {
+    "before_rows": 300,
+    "after_rows": 291,
+    "duplicates_before": 8,
+    "duplicates_removed": 9,
+    "missing_values_before": 5,
+    "missing_values_after": 0,
+    "product_names_canonicalized": 10,
+    "rows_had_missing": 5
+  },
+  "employee_tasks": {
+    "before_rows": 300,
+    "after_rows": 289,
+    "duplicates_before": 9,
+    "duplicates_removed": 11,
+    "missing_values_before": 6,
+    "missing_values_after": 0,
+    "product_names_canonicalized": 0,
+    "rows_had_missing": 6
+  },
+  "commissions": {
+    "before_rows": 300,
+    "after_rows": 291,
+    "duplicates_before": 9,
+    "duplicates_removed": 9,
+    "missing_values_before": 7,
+    "missing_values_after": 0,
+    "product_names_canonicalized": 0,
+    "rows_had_missing": 7
+  }
+}
